@@ -3,98 +3,10 @@ window.ANGLEFABLES_BANK = {
  "game": "AngleFables",
  "seed": "anglefables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "an-d-0001",
-   "template": "tri-third-angle",
-   "concept": "triangles",
-   "level": 1,
-   "title": "The third angle",
-   "prompt": "Two angles of a triangle are 60° and 20°. What is the third?",
-   "choices": [
-    "280°",
-    "90°",
-    "80°",
-    "100°"
-   ],
-   "answer": 3,
-   "explanation": "A triangle's angles add up to 180°: 180 − 60 − 20 = 100. 280°: used 360°, the total for a four-sided shape. 90°: assumed a right angle. 80°: added the two given angles.",
-   "moral": "Triangles: 180°. Four-sided shapes: 360°.",
-   "figure": {
-    "svg": "<svg class=\"an-fig\" viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"A triangle with angles 60° and 20°; the third angle is marked with a question mark.\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><polygon points=\"30,112.1 210,112.1 61.3,57.9\"/><path class=\"mark\" d=\"M39 96.5 A18 18 0 0 1 48 112.1\"/><path class=\"mark\" d=\"M192 112.1 A18 18 0 0 1 193.1 105.9\"/><path class=\"hl\" d=\"M78.2 64.1 A18 18 0 0 1 52.3 73.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\"><text x=\"62.9\" y=\"97.6\" text-anchor=\"middle\">60°</text><text x=\"150.9\" y=\"106.2\" text-anchor=\"middle\">20°</text><text x=\"71.9\" y=\"91.6\" text-anchor=\"middle\" class=\"hl\">?</text></g></g></svg>",
-    "alt": "A triangle with angles 60° and 20°; the third angle is marked with a question mark."
-   },
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 1
-   },
-   "difficulty": 2.75,
-   "seed": "anglefables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "an-d-0002",
-   "template": "circ-area",
-   "concept": "circles",
-   "level": 1,
-   "title": "A circle's area",
-   "prompt": "What is the area of a circle of radius 5?",
-   "choices": [
-    "10π",
-    "100π",
-    "5π",
-    "25π"
-   ],
-   "answer": 3,
-   "explanation": "Area is πr² with the radius 5: π · 5² = 25π. 10π: used 2πr, the circumference. 100π: squared the diameter, 10. 5π: forgot to square the radius.",
-   "moral": "Area squares the radius; circumference doesn't.",
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 1
-   },
-   "difficulty": 2.75,
-   "seed": "anglefables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "an-d-0003",
-   "template": "trig-special",
-   "concept": "trigonometry",
-   "level": 2,
-   "title": "A special angle",
-   "prompt": "What is cos 30°?",
-   "choices": [
-    "2/3",
-    "√3/2",
-    "√3/3",
-    "1/2"
-   ],
-   "answer": 1,
-   "explanation": "In a 30-60-90 triangle with hypotenuse 2, the sides are 1 (opposite 30°) and √3 (opposite 60°). cos is adjacent ÷ hypotenuse, so cos 30° = √3/2. 2/3: assumed cos changes evenly from 0° to 90°, so cos 30° = 2/3. √3/3: gave tan 30°. 1/2: gave sin 30°: sine and cosine swap between 30° and 60°.",
-   "moral": "Picture the triangle: 30-60-90 or 45-45-90.",
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 2,
-    "size": 1
-   },
-   "difficulty": 5.25,
-   "seed": "anglefables-v1:w0-2:1",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "an-d-0004",
    "template": "sim-area-value",
    "concept": "similarity",
    "level": 2,
@@ -117,12 +29,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w0-3:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
-   "puzzleVersion": 1
+   "date": "2026-12-10",
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0005",
+   "id": "an-d-0002",
    "template": "uc-solve",
    "concept": "unitcircle",
    "level": 3,
@@ -145,12 +57,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "anglefables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0006",
+   "id": "an-d-0003",
    "template": "tri-polygon",
    "concept": "triangles",
    "level": 3,
@@ -173,12 +85,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 8,
    "seed": "anglefables-v1:w0-5:0",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0007",
+   "id": "an-d-0004",
    "template": "cap-ladder",
    "concept": "mixed",
    "level": "capstone",
@@ -205,12 +117,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0008",
+   "id": "an-d-0005",
    "template": "circ-circumference",
    "concept": "circles",
    "level": 1,
@@ -233,12 +145,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0009",
+   "id": "an-d-0006",
    "template": "tri-isosceles",
    "concept": "triangles",
    "level": 1,
@@ -265,12 +177,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0010",
+   "id": "an-d-0007",
    "template": "trig-sohcahtoa",
    "concept": "trigonometry",
    "level": 2,
@@ -297,12 +209,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0011",
+   "id": "an-d-0008",
    "template": "uc-value",
    "concept": "unitcircle",
    "level": 2,
@@ -329,12 +241,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "anglefables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
-   "puzzleVersion": 1
+   "date": "2026-12-17",
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0012",
+   "id": "an-d-0009",
    "template": "tri-special",
    "concept": "triangles",
    "level": 3,
@@ -361,12 +273,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0013",
+   "id": "an-d-0010",
    "template": "sim-volume",
    "concept": "similarity",
    "level": 3,
@@ -389,12 +301,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w1-4:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0014",
+   "id": "an-d-0011",
    "template": "cap-square-in-circle",
    "concept": "mixed",
    "level": "capstone",
@@ -421,12 +333,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w1-cap:0",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
-   "puzzleVersion": 1
+   "date": "2026-12-20",
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0015",
+   "id": "an-d-0012",
    "template": "trig-radians",
    "concept": "trigonometry",
    "level": 1,
@@ -449,12 +361,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w2-1:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0016",
+   "id": "an-d-0013",
    "template": "tri-area",
    "concept": "triangles",
    "level": 1,
@@ -481,12 +393,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3,
    "seed": "anglefables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0017",
+   "id": "an-d-0014",
    "template": "uc-coterminal",
    "concept": "unitcircle",
    "level": 2,
@@ -509,12 +421,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 4.75,
    "seed": "anglefables-v1:w2-3:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0018",
+   "id": "an-d-0015",
    "template": "circ-radius",
    "concept": "circles",
    "level": 2,
@@ -537,12 +449,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w2-2:0",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0019",
+   "id": "an-d-0016",
    "template": "sim-scale-from-area",
    "concept": "similarity",
    "level": 3,
@@ -565,12 +477,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0020",
+   "id": "an-d-0017",
    "template": "circ-sector",
    "concept": "circles",
    "level": 3,
@@ -597,12 +509,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w2-5:1",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0021",
+   "id": "an-d-0018",
    "template": "cap-circle-scale",
    "concept": "mixed",
    "level": "capstone",
@@ -625,12 +537,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w2-cap:1",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0022",
+   "id": "an-d-0019",
    "template": "sim-area-scale",
    "concept": "similarity",
    "level": 1,
@@ -653,12 +565,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w3-0:3",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0023",
+   "id": "an-d-0020",
    "template": "uc-sign",
    "concept": "unitcircle",
    "level": 1,
@@ -681,12 +593,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0024",
+   "id": "an-d-0021",
    "template": "tri-hypotenuse",
    "concept": "triangles",
    "level": 2,
@@ -713,12 +625,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0025",
+   "id": "an-d-0022",
    "template": "circ-arc",
    "concept": "circles",
    "level": 2,
@@ -745,12 +657,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0026",
+   "id": "an-d-0023",
    "template": "circ-thales",
    "concept": "circles",
    "level": 3,
@@ -777,12 +689,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0027",
+   "id": "an-d-0024",
    "template": "trig-height",
    "concept": "trigonometry",
    "level": 3,
@@ -809,12 +721,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w3-4:0",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0028",
+   "id": "an-d-0025",
    "template": "cap-clock",
    "concept": "mixed",
    "level": "capstone",
@@ -837,12 +749,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
-   "puzzleVersion": 1
+   "date": "2027-01-03",
+   "serial": 25,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0029",
+   "id": "an-d-0026",
    "template": "sim-missing-side",
    "concept": "similarity",
    "level": 1,
@@ -865,12 +777,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w4-0:1",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0030",
+   "id": "an-d-0027",
    "template": "uc-reference",
    "concept": "unitcircle",
    "level": 1,
@@ -897,12 +809,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0031",
+   "id": "an-d-0028",
    "template": "tri-leg",
    "concept": "triangles",
    "level": 2,
@@ -929,12 +841,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0032",
+   "id": "an-d-0029",
    "template": "trig-identity",
    "concept": "trigonometry",
    "level": 2,
@@ -957,12 +869,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 6,
    "seed": "anglefables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0033",
+   "id": "an-d-0030",
    "template": "circ-inscribed",
    "concept": "circles",
    "level": 3,
@@ -989,12 +901,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w4-4:1",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0034",
+   "id": "an-d-0031",
    "template": "trig-mode",
    "concept": "trigonometry",
    "level": 3,
@@ -1017,12 +929,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w4-5:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0035",
+   "id": "an-d-0032",
    "template": "cap-shadow",
    "concept": "mixed",
    "level": "capstone",
@@ -1045,12 +957,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w4-cap:1",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0036",
+   "id": "an-d-0033",
    "template": "tri-third-angle",
    "concept": "triangles",
    "level": 1,
@@ -1077,12 +989,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w5-0:1",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0037",
+   "id": "an-d-0034",
    "template": "circ-area",
    "concept": "circles",
    "level": 1,
@@ -1105,12 +1017,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0038",
+   "id": "an-d-0035",
    "template": "trig-special",
    "concept": "trigonometry",
    "level": 2,
@@ -1133,12 +1045,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0039",
+   "id": "an-d-0036",
    "template": "sim-area-value",
    "concept": "similarity",
    "level": 2,
@@ -1161,12 +1073,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0040",
+   "id": "an-d-0037",
    "template": "uc-solve",
    "concept": "unitcircle",
    "level": 3,
@@ -1189,12 +1101,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "anglefables-v1:w5-4:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0041",
+   "id": "an-d-0038",
    "template": "tri-polygon",
    "concept": "triangles",
    "level": 3,
@@ -1217,12 +1129,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 8,
    "seed": "anglefables-v1:w5-5:1",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0042",
+   "id": "an-d-0039",
    "template": "cap-ladder",
    "concept": "mixed",
    "level": "capstone",
@@ -1249,12 +1161,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w5-cap:0",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0043",
+   "id": "an-d-0040",
    "template": "circ-circumference",
    "concept": "circles",
    "level": 1,
@@ -1277,12 +1189,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0044",
+   "id": "an-d-0041",
    "template": "tri-isosceles",
    "concept": "triangles",
    "level": 1,
@@ -1309,12 +1221,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0045",
+   "id": "an-d-0042",
    "template": "trig-sohcahtoa",
    "concept": "trigonometry",
    "level": 2,
@@ -1341,12 +1253,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0046",
+   "id": "an-d-0043",
    "template": "uc-value",
    "concept": "unitcircle",
    "level": 2,
@@ -1373,12 +1285,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "anglefables-v1:w6-3:5",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0047",
+   "id": "an-d-0044",
    "template": "tri-special",
    "concept": "triangles",
    "level": 3,
@@ -1405,12 +1317,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0048",
+   "id": "an-d-0045",
    "template": "sim-volume",
    "concept": "similarity",
    "level": 3,
@@ -1433,12 +1345,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0049",
+   "id": "an-d-0046",
    "template": "cap-square-in-circle",
    "concept": "mixed",
    "level": "capstone",
@@ -1465,12 +1377,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 1
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0050",
+   "id": "an-d-0047",
    "template": "trig-radians",
    "concept": "trigonometry",
    "level": 1,
@@ -1493,12 +1405,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w7-1:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0051",
+   "id": "an-d-0048",
    "template": "tri-area",
    "concept": "triangles",
    "level": 1,
@@ -1525,12 +1437,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3,
    "seed": "anglefables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0052",
+   "id": "an-d-0049",
    "template": "uc-coterminal",
    "concept": "unitcircle",
    "level": 2,
@@ -1553,12 +1465,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 4.75,
    "seed": "anglefables-v1:w7-3:0",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0053",
+   "id": "an-d-0050",
    "template": "circ-radius",
    "concept": "circles",
    "level": 2,
@@ -1581,12 +1493,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w7-2:1",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
-   "puzzleVersion": 1
+   "date": "2027-01-28",
+   "serial": 50,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0054",
+   "id": "an-d-0051",
    "template": "sim-scale-from-area",
    "concept": "similarity",
    "level": 3,
@@ -1609,12 +1521,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w7-4:1",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0055",
+   "id": "an-d-0052",
    "template": "circ-sector",
    "concept": "circles",
    "level": 3,
@@ -1641,12 +1553,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0056",
+   "id": "an-d-0053",
    "template": "cap-circle-scale",
    "concept": "mixed",
    "level": "capstone",
@@ -1669,12 +1581,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w7-cap:1",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0057",
+   "id": "an-d-0054",
    "template": "sim-area-scale",
    "concept": "similarity",
    "level": 1,
@@ -1697,12 +1609,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w8-0:1",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0058",
+   "id": "an-d-0055",
    "template": "uc-sign",
    "concept": "unitcircle",
    "level": 1,
@@ -1725,12 +1637,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0059",
+   "id": "an-d-0056",
    "template": "tri-exterior",
    "concept": "triangles",
    "level": 2,
@@ -1757,12 +1669,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0060",
+   "id": "an-d-0057",
    "template": "circ-arc",
    "concept": "circles",
    "level": 2,
@@ -1789,12 +1701,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w8-3:0",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0061",
+   "id": "an-d-0058",
    "template": "circ-thales",
    "concept": "circles",
    "level": 3,
@@ -1821,12 +1733,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w8-5:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0062",
+   "id": "an-d-0059",
    "template": "trig-height",
    "concept": "trigonometry",
    "level": 3,
@@ -1853,12 +1765,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w8-4:1",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0063",
+   "id": "an-d-0060",
    "template": "cap-clock",
    "concept": "mixed",
    "level": "capstone",
@@ -1881,12 +1793,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w8-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
-   "puzzleVersion": 1
+   "date": "2027-02-07",
+   "serial": 60,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0064",
+   "id": "an-d-0061",
    "template": "sim-missing-side",
    "concept": "similarity",
    "level": 1,
@@ -1909,12 +1821,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0065",
+   "id": "an-d-0062",
    "template": "uc-reference",
    "concept": "unitcircle",
    "level": 1,
@@ -1941,12 +1853,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w9-1:0",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0066",
+   "id": "an-d-0063",
    "template": "tri-hypotenuse",
    "concept": "triangles",
    "level": 2,
@@ -1973,12 +1885,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w9-2:0",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0067",
+   "id": "an-d-0064",
    "template": "trig-identity",
    "concept": "trigonometry",
    "level": 2,
@@ -2001,12 +1913,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 6,
    "seed": "anglefables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0068",
+   "id": "an-d-0065",
    "template": "circ-inscribed",
    "concept": "circles",
    "level": 3,
@@ -2033,12 +1945,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w9-4:0",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0069",
+   "id": "an-d-0066",
    "template": "trig-mode",
    "concept": "trigonometry",
    "level": 3,
@@ -2061,12 +1973,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w9-5:1",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0070",
+   "id": "an-d-0067",
    "template": "cap-shadow",
    "concept": "mixed",
    "level": "capstone",
@@ -2089,12 +2001,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w9-cap:0",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0071",
+   "id": "an-d-0068",
    "template": "tri-third-angle",
    "concept": "triangles",
    "level": 1,
@@ -2121,12 +2033,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0072",
+   "id": "an-d-0069",
    "template": "circ-area",
    "concept": "circles",
    "level": 1,
@@ -2149,12 +2061,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w10-1:0",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0073",
+   "id": "an-d-0070",
    "template": "trig-special",
    "concept": "trigonometry",
    "level": 2,
@@ -2177,12 +2089,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w10-2:2",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0074",
+   "id": "an-d-0071",
    "template": "sim-area-value",
    "concept": "similarity",
    "level": 2,
@@ -2205,12 +2117,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0075",
+   "id": "an-d-0072",
    "template": "uc-solve",
    "concept": "unitcircle",
    "level": 3,
@@ -2233,12 +2145,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.75,
    "seed": "anglefables-v1:w10-4:1",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0076",
+   "id": "an-d-0073",
    "template": "tri-polygon",
    "concept": "triangles",
    "level": 3,
@@ -2261,12 +2173,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 8,
    "seed": "anglefables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0077",
+   "id": "an-d-0074",
    "template": "cap-ladder",
    "concept": "mixed",
    "level": "capstone",
@@ -2293,12 +2205,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w10-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0078",
+   "id": "an-d-0075",
    "template": "circ-circumference",
    "concept": "circles",
    "level": 1,
@@ -2321,12 +2233,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w11-1:1",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0079",
+   "id": "an-d-0076",
    "template": "tri-isosceles",
    "concept": "triangles",
    "level": 1,
@@ -2353,12 +2265,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3.25,
    "seed": "anglefables-v1:w11-0:0",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0080",
+   "id": "an-d-0077",
    "template": "trig-sohcahtoa",
    "concept": "trigonometry",
    "level": 2,
@@ -2385,12 +2297,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.5,
    "seed": "anglefables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0081",
+   "id": "an-d-0078",
    "template": "uc-value",
    "concept": "unitcircle",
    "level": 2,
@@ -2417,12 +2329,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.75,
    "seed": "anglefables-v1:w11-3:1",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0082",
+   "id": "an-d-0079",
    "template": "tri-special",
    "concept": "triangles",
    "level": 3,
@@ -2449,12 +2361,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w11-5:1",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0083",
+   "id": "an-d-0080",
    "template": "sim-volume",
    "concept": "similarity",
    "level": 3,
@@ -2477,12 +2389,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0084",
+   "id": "an-d-0081",
    "template": "cap-square-in-circle",
    "concept": "mixed",
    "level": "capstone",
@@ -2509,12 +2421,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w11-cap:0",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 1
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0085",
+   "id": "an-d-0082",
    "template": "trig-radians",
    "concept": "trigonometry",
    "level": 1,
@@ -2537,12 +2449,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 2.75,
    "seed": "anglefables-v1:w12-1:0",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0086",
+   "id": "an-d-0083",
    "template": "tri-area",
    "concept": "triangles",
    "level": 1,
@@ -2569,12 +2481,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 3,
    "seed": "anglefables-v1:w12-0:0",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0087",
+   "id": "an-d-0084",
    "template": "uc-coterminal",
    "concept": "unitcircle",
    "level": 2,
@@ -2597,12 +2509,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 4.75,
    "seed": "anglefables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0088",
+   "id": "an-d-0085",
    "template": "circ-radius",
    "concept": "circles",
    "level": 2,
@@ -2625,12 +2537,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 5.25,
    "seed": "anglefables-v1:w12-2:1",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0089",
+   "id": "an-d-0086",
    "template": "sim-scale-from-area",
    "concept": "similarity",
    "level": 3,
@@ -2653,12 +2565,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.25,
    "seed": "anglefables-v1:w12-4:1",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0090",
+   "id": "an-d-0087",
    "template": "circ-sector",
    "concept": "circles",
    "level": 3,
@@ -2685,12 +2597,12 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 7.5,
    "seed": "anglefables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "an-d-0091",
+   "id": "an-d-0088",
    "template": "cap-circle-scale",
    "concept": "mixed",
    "level": "capstone",
@@ -2713,9 +2625,9 @@ window.ANGLEFABLES_BANK = {
    "difficulty": 10,
    "seed": "anglefables-v1:w12-cap:1",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
