@@ -2628,6 +2628,94 @@ window.ANGLEFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "an-d-0089",
+   "template": "tri-third-angle",
+   "concept": "triangles",
+   "level": 1,
+   "title": "The third angle",
+   "prompt": "Two angles of a triangle are 60° and 20°. What is the third?",
+   "choices": [
+    "280°",
+    "90°",
+    "80°",
+    "100°"
+   ],
+   "answer": 3,
+   "explanation": "A triangle's angles add up to 180°: 180 − 60 − 20 = 100. 280°: used 360°, the total for a four-sided shape. 90°: assumed a right angle. 80°: added the two given angles.",
+   "moral": "Triangles: 180°. Four-sided shapes: 360°.",
+   "figure": {
+    "svg": "<svg class=\"an-fig\" viewBox=\"0 0 240 170\" role=\"img\" aria-label=\"A triangle with angles 60° and 20°; the third angle is marked with a question mark.\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><polygon points=\"30,112.1 210,112.1 61.3,57.9\"/><path class=\"mark\" d=\"M39 96.5 A18 18 0 0 1 48 112.1\"/><path class=\"mark\" d=\"M192 112.1 A18 18 0 0 1 193.1 105.9\"/><path class=\"hl\" d=\"M78.2 64.1 A18 18 0 0 1 52.3 73.5\"/><g fill=\"currentColor\" stroke=\"none\" font-size=\"13\"><text x=\"62.9\" y=\"97.6\" text-anchor=\"middle\">60°</text><text x=\"150.9\" y=\"106.2\" text-anchor=\"middle\">20°</text><text x=\"71.9\" y=\"91.6\" text-anchor=\"middle\" class=\"hl\">?</text></g></g></svg>",
+    "alt": "A triangle with angles 60° and 20°; the third angle is marked with a question mark."
+   },
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 1
+   },
+   "difficulty": 2.75,
+   "seed": "anglefables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "an-d-0090",
+   "template": "circ-area",
+   "concept": "circles",
+   "level": 1,
+   "title": "A circle's area",
+   "prompt": "What is the area of a circle of radius 5?",
+   "choices": [
+    "10π",
+    "100π",
+    "5π",
+    "25π"
+   ],
+   "answer": 3,
+   "explanation": "Area is πr² with the radius 5: π · 5² = 25π. 10π: used 2πr, the circumference. 100π: squared the diameter, 10. 5π: forgot to square the radius.",
+   "moral": "Area squares the radius; circumference doesn't.",
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 1
+   },
+   "difficulty": 2.75,
+   "seed": "anglefables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-03-23",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "an-d-0091",
+   "template": "trig-special",
+   "concept": "trigonometry",
+   "level": 2,
+   "title": "A special angle",
+   "prompt": "What is cos 30°?",
+   "choices": [
+    "2/3",
+    "√3/2",
+    "√3/3",
+    "1/2"
+   ],
+   "answer": 1,
+   "explanation": "In a 30-60-90 triangle with hypotenuse 2, the sides are 1 (opposite 30°) and √3 (opposite 60°). cos is adjacent ÷ hypotenuse, so cos 30° = √3/2. 2/3: assumed cos changes evenly from 0° to 90°, so cos 30° = 2/3. √3/3: gave tan 30°. 1/2: gave sin 30°: sine and cosine swap between 30° and 60°.",
+   "moral": "Picture the triangle: 30-60-90 or 45-45-90.",
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 2,
+    "size": 1
+   },
+   "difficulty": 5.25,
+   "seed": "anglefables-v1:w0-2:1",
+   "capstone": false,
+   "date": "2027-03-24",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
