@@ -28,7 +28,7 @@
   function render(puzzle, area, play) {
     area.append(
       el('p', { class: 'an-prompt' }, puzzle.prompt),
-      figure(puzzle),
+      ...[figure(puzzle)].filter(Boolean), // a puzzle with no figure adds nothing (append would print "null")
       el('ul', { class: 'an-options', 'aria-label': 'Four choices' }, puzzle.choices.map((text, i) => {
         const tried = play.answers.includes(i);
         const reveal = play.done && i === puzzle.answer;
